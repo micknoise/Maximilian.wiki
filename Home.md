@@ -1,1 +1,1 @@
-Welcome to the Maximilian wiki!
+Welcome to the Maximilian wiki.
