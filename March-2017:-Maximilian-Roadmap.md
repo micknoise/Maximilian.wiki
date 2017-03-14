@@ -15,7 +15,7 @@
 * Why are there two versions on CodeCircle?
 * Integrate audio input into maxi functions.
 * Is it possible to have the C++ and JS versions share a code base?
-
+* Maxilib issues from [gitlab](http://gitlab.doc.gold.ac.uk/dclar011/maxi-js-emscripten/issues)
 
 
 ### Go through issues here and on gitlab to find other bugs and feature requests
