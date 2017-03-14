@@ -2,13 +2,19 @@
 
 * factor out core code to be included in "main" and "ofx" repositories.
 * remove any binary files from the repository
+* Is it possible to merge the "fish police" branch
 
 ### New features
+
+* Apparently there is some code on gitorious with a less permissive license. Can we merge that, or include it as a submodule?
+* Integrate biquad into maxi functions?
 
 ### MaxiLib aka maximJS
 
 * What is the name of this library?
 * Why are there two versions on CodeCircle?
+* Integrate audio input into maxi functions.
+* Is it possible to have the C++ and JS versions share a code base?
 
 
 
