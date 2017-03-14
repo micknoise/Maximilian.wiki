@@ -3,6 +3,7 @@
 * factor out core code to be included in "main" and "ofx" repositories.
 * remove any binary files from the repository
 * Is it possible to merge the "fish police" branch
+* Using cmake would expedite inclusion in other libraries (eg Rapid-Mix)
 
 ### New features
 
