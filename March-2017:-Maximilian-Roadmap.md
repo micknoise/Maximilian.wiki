@@ -20,15 +20,66 @@
 
 -------------------------
 
-### Simon's notes
+### Simon's notes on maximJs
 
 #### Code consistency & syntax
 
-* maxiEnvelope, maxiEnv
+##### maxiEnvelope, maxiEnv
 - combine into a single object
 - remove inconsistent implementation (eg. set methods for adsr but not others, trigger and release methods)
 - attack, decay and release times as seconds not coefficients or milliseconds
 
+##### maxiTimestretch
+- use camel casing like the other objects
 
+##### maxiPitchStretch
+- This has bothered me for years. Please can we call it either maxiPitchTime or maxiShiftStretch ? Please ?
+
+##### convert, maxiTools
+- These feel like they should be static functions not methods
+
+##### maxiDelay
+- Currently uses milliseconds where all other objects are using seconds
+
+#### Missing/broken Features
+
+##### maxiSample
+- Can’t access the length of the sample (returns undefined)
+- Can’t access the current playback position
+- I suggest copying maxiPitchStretch nomenclature 
+setPosition, getPosition, getNormalisedPosition, getNumSamples
+- Why load the sample from the audio context ? Is there a way to avoid this
+- Strange behaviour when loading samples in both JS and C++
+- Playback rate is affected by start and end points - this is pretty counterintuitive
+- No start and end positions for playOnce
+- .setSample - does this work ? does it take the file address ?
+- Stereo samples. How is this handled ? Maybe we need a maxiStereoSample object ?
+
+##### maxiPitchStretch, maxiTimestretch, maxiPitchShift
+- No consistency of methods between these three objects.
+
+###### MaxiPitchShift:
+
+.play
+.setSample
+
+###### MaxiTimestretch:
+
+.getNormalisedPosition
+.getPosition
+.play
+.play2 - ???
+.setPosition
+.setSample
+
+###### MaxiPitchStretch:
+
+.getNormalisedPosition
+.getPosition
+.play
+.setLoopEnd
+.setLoopStart
+.setPosition
+.setSample
 
 ### Go through issues here and on gitlab to find other bugs and feature requests
