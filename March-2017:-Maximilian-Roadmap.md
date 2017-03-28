@@ -82,4 +82,25 @@ setPosition, getPosition, getNormalisedPosition, getNumSamples
 .setPosition
 .setSample
 
+##### maxiGrainPlayer
+Can we have a grainPlayer that takes the following arguments
+
+- trigger
+- grainDur
+- rate
+- pos
+
+I always end up reconstructing this from the maxiGrain object which is annoying.
+
+Ideally I would love an inheritable player class where I could write my own playback functions processing the sample with other maxiLib objects as well.
+
+##### maxiMix
+Is there any way around the vector double issue ?
+Really weird that pan goes from 0 to 1 not -1 to 1
+
+##### Reverb
+
+##### Filters
+The biquad filters don’t seem to work - let’s have Butterworth LPF, HPF and BPF 
+
 ### Go through issues here and on gitlab to find other bugs and feature requests
