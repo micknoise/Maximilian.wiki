@@ -38,8 +38,10 @@
 ##### convert, maxiTools
 - These feel like they should be static functions not methods
 
-##### maxiDelay
+##### maxiDelayline
+- Camel casing for consistency
 - Currently uses milliseconds where all other objects are using seconds
+
 
 #### Missing/broken Features
 
