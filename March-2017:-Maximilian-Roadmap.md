@@ -103,4 +103,58 @@ Really weird that pan goes from 0 to 1 not -1 to 1
 ##### Filters
 The biquad filters don’t seem to work - let’s have Butterworth LPF, HPF and BPF 
 
+##### Convert
+We have .mtof now let’s have 
+
+.ftom
+.atodb
+.dbtoa
+
+##### Simple envelope types
+Line
+Xline
+AttackRelease
+AttackSustainRelease
+OnePole
+
+##### Envelope Follower
+The name is there but it’s undefined
+
+
+#### Javascript/student friendly
+
+Could we write a wrapper class for maxiLib.
+How much overhead is in an extra function call ?
+This way users can easily read the source code / use the console to discern functions ?
+Ideally maxiLib would be organised into readable wrapper code and stripped down sound engine.
+
+#### Documentation
+
+##### JS Examples
+Consider adjusting the volume !
+Use more variables and improve comments to make it clear what the arguments are
+Lots of variants on sequencing - why not use clock all the way through ?
+
+- Counting 2 has an error
+- Poor code formatting in Counting 3
+- Counting 4 - improve readability
+- Envelope - implicitly adds a property called trigger to myEnvelope - very confusing
+- Filter Example - horrible code formatting for conditional / could we start with a more straightforward filter before this version
+- FiltersSVF - doesn’t appear to do much
+- Advanced filters - this isn’t really an example as none of these filters are included in maxiLIb
+- Monosynth - yet another variation on sequencing
+- Polysynth - displayed code is incomplete (it works fine on chrome)
+- Replicant - still has cout in it !
+- Compressor not sure why the commented out code is there
+- Additive Synth - incorrectly labelled. Should be one of the earlier examples
+- Analysis  - it might be useful to have a simple canvas drawing wrapper as an addon / part of maxiLib ?
+- Granular Synthesis - not what I think of when I hear the term. The comments are confusing. There aren’t enough comments and the output is pretty boring.
+- Sample Example - surely goes ahead of grains and drumMachine. Why the sine player
+
+##### API
+
+- improve on the current API docs
+- how about a processing style reference page ?
+
+
 ### Go through issues here and on gitlab to find other bugs and feature requests
