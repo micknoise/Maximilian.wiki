@@ -56,6 +56,7 @@ setPosition, getPosition, getNormalisedPosition, getNumSamples
 - No start and end positions for playOnce
 - .setSample - does this work ? does it take the file address ?
 - Stereo samples. How is this handled ? Maybe we need a maxiStereoSample object ?
+- Reverse rates don't work properly. Plays correctly then produces a load of noise. Probably some minor logic with the counter
 
 ##### maxiPitchStretch, maxiTimestretch, maxiPitchShift
 - No consistency of methods between these three objects.
