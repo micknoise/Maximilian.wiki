@@ -18,12 +18,17 @@
 * Is it possible to have the C++ and JS versions share a code base?
 * Maxilib issues from [gitlab](http://gitlab.doc.gold.ac.uk/dclar011/maxi-js-emscripten/issues)
 
+-------------------------
+
+### Simon's notes
+
 #### Code consistency & syntax
 
 * maxiEnvelope, maxiEnv
- - combine into a single object
- - remove inconsistent implementation (eg. set methods for adsr but not others, trigger and release methods)
- - attack, decay and release times as seconds not coefficients or milliseconds
+- combine into a single object
+- remove inconsistent implementation (eg. set methods for adsr but not others, trigger and release methods)
+- attack, decay and release times as seconds not coefficients or milliseconds
+
 
 
 ### Go through issues here and on gitlab to find other bugs and feature requests
