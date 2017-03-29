@@ -15,6 +15,7 @@
 * What is the name of this library?
 * Why are there two versions on CodeCircle?
 * Adjust Emscripten compile to set Modularize=1.
+* Add date/version output to MaxiLib
 * Integrate audio input into maxi functions.
 * Is it possible to have the C++ and JS versions share a code base?
 * Maxilib issues from [gitlab](http://gitlab.doc.gold.ac.uk/dclar011/maxi-js-emscripten/issues)
