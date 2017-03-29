@@ -1,14 +1,14 @@
 ### Repository management
 
 * factor out core code to be included in "main" and "ofx" repositories.
-* remove any binary files from the repository
-* Is it possible to merge the "fish police" branch
-* Using cmake would expedite inclusion in other libraries (eg Rapid-Mix)
+* remove any binary files from the repository (&#x1F535; adding today)
+* Is it possible to merge the "fish police" branch (&#x1F534; No)
+* Using cmake would expedite inclusion in other libraries (eg Rapid-Mix, &#x1F534; No)
 
 ### New features
 
 * Apparently there is some code on gitorious with a less permissive license. Can we merge that, or include it as a submodule?
-* Integrate biquad into maxi functions? (&#x1F534; _<< adding today_)
+* Integrate biquad into maxi functions? (&#x1F535; adding today)
 
 ### MaxiLib aka maximJS
 
