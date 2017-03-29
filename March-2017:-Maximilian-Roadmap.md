@@ -8,7 +8,7 @@
 ### New features
 
 * Apparently there is some code on gitorious with a less permissive license. Can we merge that, or include it as a submodule?
-* Integrate biquad into maxi functions?
+* Integrate biquad into maxi functions? (_<< adding today_)
 
 ### MaxiLib aka maximJS
 
