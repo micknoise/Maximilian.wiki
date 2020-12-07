@@ -1,1 +1,1 @@
-Welcome to the Maximilian wiki.
+[<img src="https://i.imgur.com/fnWaPff.png">](https://discord.gg/pYQ4Ezn7Ad)
